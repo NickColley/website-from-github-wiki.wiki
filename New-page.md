@@ -1,1 +1,1 @@
-## Sub heading :)
+## Sub heading
