@@ -4,4 +4,4 @@ This is another page with things inside it.
 
 And more text here.
 
-[Nested page of another page](Nested-page-of-another-page)
+[Nested page of another page](./Nested-page-of-another-page)
