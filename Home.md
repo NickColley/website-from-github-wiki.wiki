@@ -1,5 +1,3 @@
-# Welcome to the website-from-github-wiki wiki!
+## Pages
 
-Some text here
-
-## another heading
+- [Link to another page](./New-page)
