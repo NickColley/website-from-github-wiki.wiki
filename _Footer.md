@@ -1,1 +1,1 @@
-[Give feedback or raise issues on on Github](https://github.com/NickColley/website-from-github-wiki/issues).
+[Give feedback](https://github.com/NickColley/website-from-github-wiki/discussions) or [report bugs](https://github.com/NickColley/website-from-github-wiki/issues) on Github.
