@@ -1,4 +1,4 @@
 ## Sidebar
 
-- [Top level][./Top-level]
-    - [Second level][./Second-level]
+- [Top level](./Top-level)
+    - [Second level](./Second-level)
