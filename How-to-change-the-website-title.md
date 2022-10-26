@@ -1,5 +1,4 @@
-1. Create a file with the title `_config`.
-2. Add the following markdown content
+1. Create a file with the title `_config`, with the following content:
 
 ```markdown
 <!---
