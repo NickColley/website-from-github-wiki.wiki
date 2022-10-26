@@ -1,1 +1,1 @@
-Found a problem or need a feature? [Raise an issue on Github](https://github.com/NickColley/website-from-github-wiki/issues).
+[Give feedback or raise issues on on Github](https://github.com/NickColley/website-from-github-wiki/issues).
