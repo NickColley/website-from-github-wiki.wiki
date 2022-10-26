@@ -1,3 +1,3 @@
 <!---
-siteName: Website from GitHub Wiki
+siteTitle: Website from GitHub Wiki
 --->
