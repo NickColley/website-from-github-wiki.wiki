@@ -1,4 +1,12 @@
-## Consectetur adipiscing elit
-Quisque at consequat ante. Nullam vestibulum suscipit nisi vulputate pellentesque. Pellentesque maximus sem non sem maximus consectetur. Etiam nec iaculis est, ac scelerisque est. Quisque fringilla diam elit, id lobortis nunc ultrices vel. Maecenas a felis vel mauris feugiat tincidunt nec eu sem. Curabitur luctus nisl in volutpat vehicula.
+# Website from GitHub wiki
 
-[[Top level]]
+Generate a website from the GitHub Wiki.
+
+## Getting started
+
+### 1. [Create your own project from this template](../../generate)
+### 2. [Set GitHub Pages source to deploy from GitHub Actions](../../settings/pages)
+![](https://user-images.githubusercontent.com/2445413/197603559-73010df7-1e4e-492d-934c-8bbd85f40798.png)
+
+### 3. [Create your first wiki page](../../wiki)
+### 4. Now [check your environments for your deployed website](../../deployments?environment=github-pages#activity-log).
