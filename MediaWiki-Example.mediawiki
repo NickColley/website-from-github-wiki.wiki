@@ -1,7 +1,0 @@
-== Level 2 ==
-
-Text before
-----
-Text after
-
-[[Top level]]
