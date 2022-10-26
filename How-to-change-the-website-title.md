@@ -1,8 +1,11 @@
 1. Create a file with the title `_config`.
 2. Add the following markdown content
-    ```yaml
-    websiteTitle: My Custom Title
-    ```
+
+```markdown
+<!---
+websiteTitle: My Custom Title
+--->
+```
 
 
 You can see an example of the configuration for this website here:
