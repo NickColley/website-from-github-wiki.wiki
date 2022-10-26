@@ -1,7 +1,3 @@
-# Website from GitHub wiki
-
-Generate a website from the GitHub Wiki.
-
 ## Getting started
 
 ### 1. Create your own project from this template
