@@ -1,3 +1,3 @@
 ```yaml
-siteTitle: Website from GitHub Wiki
+websiteTitle: Website from GitHub Wiki
 ```
