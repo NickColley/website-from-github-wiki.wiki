@@ -1,4 +1,4 @@
-Automatically create a website from your [GitHub wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis) on [GitHub Pages](https://pages.github.com/).
+Automatically create a website from your [GitHub wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis).
 
 ## Getting started
 
