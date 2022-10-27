@@ -113,6 +113,15 @@ undefinedContainerDirectiveContent
 
 #7
 
+## Table
+
+| Instead&nbsp;of&nbsp;saying | Try instead | Why? |
+| - | - | - |
+| Insane, Mad, Mental | Wild, Shocking, Intense | Mental illness is not a moral failing and you can be mentally ill and not a bad person |
+| Stupid, Idiot, Dumb | Nonsense, Ignorant | Insults around intelligence are often used when we could argue against a specific point. |
+| Lame | Boring, Sad | Avoid conflating motor impairments with something bad. |
+| "I'm so OCD" | I'm fixated on [thing], I'm particular about [thing] | OCD is a serious mental health condition and should not be trivialised. |
+
 [^1]: This is the footnote.
 
 From: https://www.markdownguide.org/cheat-sheet/
